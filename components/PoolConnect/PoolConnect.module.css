@@ -1,0 +1,82 @@
+.PoolConnect_box{
+    background-color: #1e1e1e;
+    padding: 1rem 2rem;
+     width: max-content;
+    border-radius: .5rem;
+}
+.PoolConnect_box_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.PoolConnect_box_header h2{
+    font-size: 2rem;
+}
+.PoolConnect_box_header p {
+    background-color: #fa007a;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    color: #1e1e1e;
+    font-weight: 700;
+    cursor: pointer;
+}
+.PoolConnect_box_middle{
+    text-align: center;
+}
+.PoolConnect_box_middle button{
+    background-color: #fa007a;
+    border: 0;
+    outline: 0;
+    padding: .5rem 3rem;
+    border-radius: 4rem;
+    color: #1e1e1e;
+    font-size: 1.3rem;
+    font-weight: 540;
+    cursor: pointer;
+    margin-top: .4rem;
+}
+.PoolConnect_box_info{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 1rem;
+    /* line-height: 0; */
+    margin-top: 2rem;
+}
+.PoolConnect_box_info_right,
+.PoolConnect_box_info_left {
+    border: 1px solid #fa007a;
+    padding: .5rem;
+    border-radius: .5rem;
+}
+.PoolConnect_box_info_right,
+.PoolConnect_box_info_left p{
+    font-size: .9rem;
+}
+@media only screen and (max-width: 35em) {
+   
+    .PoolConnect_box{
+        width: fit-content;
+        position:relative;
+        left:-15%;
+    }
+        .PoolConnect_box_header{
+            gap: 2rem;
+        }
+    .PoolConnect_box_info {
+            line-height: 1;
+            width: 100%;
+            font-size: .8rem;
+        }
+}
+@media only screen and (max-width: 800px) {
+
+    .PoolConnect_box {
+        width: 144%;
+       
+        
+    }
+
+   
+
+   
+}
